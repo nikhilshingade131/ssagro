@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/ssagro/static/css/main.d407ab1b.css",
+    "main.js": "/ssagro/static/js/main.062c4fed.js",
+    "static/media/ssagro.jpg": "/ssagro/static/media/ssagro.ee6f4a570f9185838084.jpg",
+    "index.html": "/ssagro/index.html",
+    "main.d407ab1b.css.map": "/ssagro/static/css/main.d407ab1b.css.map",
+    "main.062c4fed.js.map": "/ssagro/static/js/main.062c4fed.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d407ab1b.css",
+    "static/js/main.062c4fed.js"
+  ]
+}
